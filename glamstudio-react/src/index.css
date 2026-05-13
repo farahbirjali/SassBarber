@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { @apply bg-white text-gray-900 font-sans; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-500 text-white px-4 py-2 rounded-lg font-medium hover:bg-primary-600 transition-colors;
+  }
+  .btn-secondary {
+    @apply bg-white text-gray-700 px-4 py-2 rounded-lg font-medium border border-gray-200 hover:bg-gray-50 transition-colors;
+  }
+  .card {
+    @apply bg-white rounded-xl border border-gray-100 shadow-sm;
+  }
+  .input {
+    @apply w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary-300 focus:border-transparent;
+  }
+  .badge-pending   { @apply bg-yellow-50 text-yellow-700 text-xs font-medium px-2 py-0.5 rounded-full border border-yellow-200; }
+  .badge-confirmed { @apply bg-blue-50 text-blue-700 text-xs font-medium px-2 py-0.5 rounded-full border border-blue-200; }
+  .badge-progress  { @apply bg-purple-50 text-purple-700 text-xs font-medium px-2 py-0.5 rounded-full border border-purple-200; }
+  .badge-completed { @apply bg-green-50 text-green-700 text-xs font-medium px-2 py-0.5 rounded-full border border-green-200; }
+  .badge-cancelled { @apply bg-red-50 text-red-700 text-xs font-medium px-2 py-0.5 rounded-full border border-red-200; }
+  .badge-noshow    { @apply bg-gray-50 text-gray-600 text-xs font-medium px-2 py-0.5 rounded-full border border-gray-200; }
+}
